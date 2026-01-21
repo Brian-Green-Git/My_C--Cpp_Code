@@ -2,10 +2,15 @@
 //
 
 #include <iostream>
+using namespace std;
 
 int main()
 {
     std::cout << "Hello World!\n";
+	cout << "Welcome to C++ programming." << endl;
+	cout << "This is a simple console application." << endl;
+	return 0;
+
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
