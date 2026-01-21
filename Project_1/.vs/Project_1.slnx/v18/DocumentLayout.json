@@ -1,12 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\brian green\\Desktop\\MyGithub_code\\My_C--Cpp_Code\\Project_1\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{ABD8204C-640D-4997-80A8-77542F39D3EB}|Project_1.vcxproj|C:\\Users\\brian green\\Desktop\\MyGithub_code\\My_C--Cpp_Code\\Project_1\\Project_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{ABD8204C-640D-4997-80A8-77542F39D3EB}|Project_1.vcxproj|solutionrelative:Project_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -14,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -23,19 +18,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Project_1.cpp",
-              "DocumentMoniker": "C:\\Users\\brian green\\Desktop\\MyGithub_code\\My_C--Cpp_Code\\Project_1\\Project_1.cpp",
-              "RelativeDocumentMoniker": "Project_1.cpp",
-              "ToolTip": "C:\\Users\\brian green\\Desktop\\MyGithub_code\\My_C--Cpp_Code\\Project_1\\Project_1.cpp",
-              "RelativeToolTip": "Project_1.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-01-21T15:31:03.129Z",
-              "EditorCaption": ""
             }
           ]
         }
